@@ -46,9 +46,11 @@ aRPEe zones:
 
 
 Some of great StraTistiX functions are in panel on the left side:
-![](https://raw.githubusercontent.com/KamensekD/StraTistiX/rebase200/misc/Wiki/shortucts1.png)
+
+![](https://raw.githubusercontent.com/KamensekD/StraTistiX/rebase200/misc/Wiki/Shortucts1.png)
 
 
-Here you can find, among others, *Mapflippers*, *Google Maps/StreetView*, *Slope Colored Map/Profile*,...
+Here you can find, among others, **Mapflippers**, **Google Maps/StreetView**, **Slope Colored Map/Profile**, **CSV Export**...
 
-![](https://raw.githubusercontent.com/KamensekD/StraTistiX/rebase200/misc/Wiki/slopeprofile.png)
+![](https://raw.githubusercontent.com/KamensekD/StraTistiX/rebase200/misc/Wiki/SlopeProfile.png)
+
