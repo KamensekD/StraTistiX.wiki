@@ -26,6 +26,7 @@ Set your Max and Rest Heartrates and cycling FTP power:
 ![](https://raw.githubusercontent.com/KamensekD/StraTistiX/rebase200/misc/Wiki/RunInfo.png)
 
 You can use it to analyze your performance and track your progress, or just for fun.
+
 **Hint**: Circle shows you percentage, bar graph gives you minutes in each aRPEe zone. aRPEe score is workout's overall average
 
 
