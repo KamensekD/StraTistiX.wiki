@@ -23,7 +23,7 @@ Set your Max and Rest Heartrates and cycling FTP power:
 
 
 
-StraTistiX displays a lot of additional info/statistics/graphics about workout:
+## StraTistiX displays a lot of extra info/statistics/graphics about workout:
 
 ![](https://raw.githubusercontent.com/KamensekD/StraTistiX/rebase200/misc/Wiki/RunInfo.png)
 
@@ -31,7 +31,7 @@ StraTistiX displays a lot of additional info/statistics/graphics about workout:
 
 
 
-extended statistics is displayed by left-clicking the table:
+### extended statistics is displayed by left-clicking the table:
 
 ![](https://raw.githubusercontent.com/KamensekD/StraTistiX/rebase200/misc/Wiki/RunStats.png)
 
@@ -39,13 +39,13 @@ extended statistics is displayed by left-clicking the table:
 
 
 
-aRPEe zones
+### aRPEe zones:
 
 ![](https://raw.githubusercontent.com/KamensekD/StraTistiX/rebase200/misc/Wiki/aRPEe.png)
 
 
 
-Some of great StraTistiX functions are in the left side panel:
+### Some of the most useful StraTistiX functions are in the left side panel:
 
 ![](https://raw.githubusercontent.com/KamensekD/StraTistiX/rebase200/misc/Wiki/Shortcuts1.png)
 
@@ -58,13 +58,13 @@ Here you can find, among others, **Mapflippers**, **Google Maps/StreetView**, **
 
 
 
-**Yeary progression** table and graph are accessible from your **profile page**:
+### **Year progression** table and graph are accessible from your **profile page**:
 
 ![](https://raw.githubusercontent.com/KamensekD/StraTistiX/rebase200/misc/Wiki/YearProgression.png)
 ![](https://raw.githubusercontent.com/KamensekD/StraTistiX/rebase200/misc/Wiki/YearProgression1.png)
 
 
 
-Segment time difference to KOMS/your PRs are Cycling-only for now:
+### Segment time difference to KOMS/your PRs are Cycling-only for now:
 ![](https://raw.githubusercontent.com/KamensekD/StraTistiX/rebase200/misc/Wiki/BikeSegments.png)
 
