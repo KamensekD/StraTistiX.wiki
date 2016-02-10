@@ -39,18 +39,32 @@ extended statistics is displayed by left-clicking the table:
 
 
 
-aRPEe zones:
+aRPEe zones
 
 ![](https://raw.githubusercontent.com/KamensekD/StraTistiX/rebase200/misc/Wiki/aRPEe.png)
 
 
 
-Some of great StraTistiX functions are in panel on the left side:
+Some of great StraTistiX functions are in the left side panel:
 
-![](https://raw.githubusercontent.com/KamensekD/StraTistiX/rebase200/misc/Wiki/Shortucts1.png)
+![](https://raw.githubusercontent.com/KamensekD/StraTistiX/rebase200/misc/Wiki/Shortcuts1.png)
+
 
 
 Here you can find, among others, **Mapflippers**, **Google Maps/StreetView**, **Slope Colored Map/Profile**, **CSV Export**...
 
+![](https://raw.githubusercontent.com/KamensekD/StraTistiX/rebase200/misc/Wiki/MapFlippers.png)
 ![](https://raw.githubusercontent.com/KamensekD/StraTistiX/rebase200/misc/Wiki/SlopeProfile.png)
+
+
+
+**Yeary progression** table and graph are accessible from your **profile page**:
+
+![](https://raw.githubusercontent.com/KamensekD/StraTistiX/rebase200/misc/Wiki/YearProgression.png)
+![](https://raw.githubusercontent.com/KamensekD/StraTistiX/rebase200/misc/Wiki/YearProgression1.png)
+
+
+
+Segment time difference to KOMS/your PRs are Cycling-only for now:
+![](https://raw.githubusercontent.com/KamensekD/StraTistiX/rebase200/misc/Wiki/BikeSegments.png)
 
