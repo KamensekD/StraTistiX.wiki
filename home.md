@@ -1,3 +1,5 @@
+##Welcome to the StraTistiX wiki!##
+
 **It gives You a few hints about how to use StraTistiX's main features**
 
 After successful installation of StraTistiX, first thing You should do is **set Your HR parameters**.
