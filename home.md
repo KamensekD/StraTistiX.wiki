@@ -2,6 +2,7 @@
 
 **It gives You a few hints about how to use StraTistiX's main features**
 
+
 * First thing You should do after installation of StraTistiX is **setting Your HR parameters**.
 
 From StraTistiX menu:
@@ -21,11 +22,14 @@ Set your Max and Rest Heartrates and cycling FTP power:
 ![](https://raw.githubusercontent.com/KamensekD/StraTistiX/rebase200/misc/Wiki/HealthSettings.png)
 
 
+
 StraTistiX displays a lot of additional info/statistics/graphics about workout:
 
 ![](https://raw.githubusercontent.com/KamensekD/StraTistiX/rebase200/misc/Wiki/RunInfo.png)
 
 **Hint**: Circle shows you percentage, bar graph gives you minutes in each aRPEe zone. aRPEe score is workout's overall average
+
+
 
 extended statistics is displayed by left-clicking the table:
 
@@ -33,9 +37,18 @@ extended statistics is displayed by left-clicking the table:
 
 **Note**: You only get analysis of streams, that are saved in your workouts; if you don't use HR sensor/belt, then you can't get HR-related stuff
 
+
+
 aRPEe zones:
 
 ![](https://raw.githubusercontent.com/KamensekD/StraTistiX/rebase200/misc/Wiki/aRPEe.png)
 
 
 
+Some of great StraTistiX functions are in panel on the left side:
+![](https://raw.githubusercontent.com/KamensekD/StraTistiX/rebase200/misc/Wiki/shortucts1.png)
+
+
+Here you can find, among others, *Mapflippers*, *Google Maps/StreetView*, *Slope Colored Map/Profile*,...
+
+![](https://raw.githubusercontent.com/KamensekD/StraTistiX/rebase200/misc/Wiki/slopeprofile.png)
