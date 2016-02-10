@@ -29,6 +29,7 @@ You can use it to analyze your performance and track your progress, or just for 
 
 **Hint**: Circle shows you percentage, bar graph gives you minutes in each aRPEe zone. aRPEe score is workout's overall average
 
+**Hint**: At the bottom of the colorful table, you can see (in green) grade profile "word estimate", minimum/maximum altitude and their difference, percents of distance and time of downhill (DH), flat and uphill (UP) and estimate of average climbing grade (taking in account only uphill parts)
 
 
 ### extended statistics is displayed by left-clicking the table:
