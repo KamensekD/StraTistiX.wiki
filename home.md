@@ -1,9 +1,7 @@
-##Welcome to the StraTistiX wiki!##
+**StraTistiX Wiki gives You a few hints about how to use it's main features**
 
-**It gives You a few hints about how to use StraTistiX's main features**
-
-
-* First thing You should do after installation of StraTistiX is **setting Your HR parameters**.
+**Installing** StraTistiX is easy - just go to Google's Chrome Web Store http://goo.gl/8Ss6Sg and click **"Add to Chrome"**
+First thing You should do after installation of StraTistiX is to **set Your HR parameters**.
 
 From StraTistiX menu:
 
@@ -27,6 +25,7 @@ Set your Max and Rest Heartrates and cycling FTP power:
 
 ![](https://raw.githubusercontent.com/KamensekD/StraTistiX/rebase200/misc/Wiki/RunInfo.png)
 
+You can use it to analyze your performance and track your progress, or just for fun.
 **Hint**: Circle shows you percentage, bar graph gives you minutes in each aRPEe zone. aRPEe score is workout's overall average
 
 
