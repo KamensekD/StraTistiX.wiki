@@ -21,7 +21,7 @@ Set your Max and Rest Heartrates and cycling FTP power:
 
 
 
-## StraTistiX displays a lot of extra info/statistics/graphics about workout:
+## StraTistiX displays a lot of extra info/statistics/graphics about workouts:
 
 ![](https://raw.githubusercontent.com/KamensekD/StraTistiX/rebase200/misc/Wiki/RunInfo.png)
 
@@ -31,6 +31,9 @@ You can use it to analyze your performance and track your progress, or just for 
 
 **Hint**: At the bottom of the colorful table, you can see (in green) grade profile "word estimate", minimum/maximum altitude and their difference, percents of distance and time of downhill (DH), flat and uphill (UP) and estimate of average climbing grade (taking in account only uphill parts)
 
+**Note**: When looking at workouts that aren't yours, all HR-Related info is calculated with YOUR HR settings hence most probably wrong (unless the other athlete has very similar min and max hr).
+
+**Hint**: "race" workouts open in "Race Analysis" view. To get all the info in "Overview" view, please refresh page when there!
 
 ### extended statistics is displayed by left-clicking the table:
 
