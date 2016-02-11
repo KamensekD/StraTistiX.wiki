@@ -15,7 +15,7 @@ select Health Settings:
 
 **Hint**: right-click to StraTistiX v#.#.# release notes clears local cache and displays latest release notes
 
-Set your Max and Rest Heartrates and cycling FTP power:
+Set your Max and Rest Heartrates (and cycling FTP power estimate, if you know it):
 
 ![](https://raw.githubusercontent.com/KamensekD/StraTistiX/rebase200/misc/Wiki/HealthSettings.png)
 
@@ -27,9 +27,9 @@ Set your Max and Rest Heartrates and cycling FTP power:
 
 You can use it to analyze your performance and track your progress, or just for fun.
 
-**Hint**: Circle shows you percentage, bar graph gives you minutes in each aRPEe zone. aRPEe score is workout's overall average
+**Note**: Circle shows you percentage, bar graph gives you minutes in each aRPEe zone. aRPEe score is workout's overall average
 
-**Hint**: At the bottom of the colorful table, you can see (in green) grade profile "word estimate", minimum/maximum altitude and their difference, percents of distance and time of downhill (DH), flat and uphill (UP) and estimate of average climbing grade (taking in account only uphill parts)
+**Note**: At the bottom of the colorful table, you can see (in green) grade profile "word estimate", minimum/maximum altitude and their difference, percents of distance and time of downhill (DH), flat and uphill (UP) and estimate of average climbing grade (taking in account only uphill parts)
 
 **Note**: When looking at workouts that aren't yours, all HR-Related info is calculated with YOUR HR settings hence most probably wrong (unless the other athlete has very similar min and max hr).
 
@@ -43,7 +43,7 @@ You can use it to analyze your performance and track your progress, or just for 
 
 
 
-### aRPEe zones:
+### aRPEe score/zones:
 
 ![](https://raw.githubusercontent.com/KamensekD/StraTistiX/rebase200/misc/Wiki/aRPEe.png)
 
